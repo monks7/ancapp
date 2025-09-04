@@ -1,0 +1,163 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>AncestralApp</name>
+    </assembly>
+    <members>
+        <member name="T:AncestralApp.ViewModels.AboutViewModel">
+            <inheritdoc/>
+            <inheritdoc/>
+        </member>
+        <member name="P:AncestralApp.ViewModels.AboutViewModel.Mensaje">
+            <inheritdoc cref="F:AncestralApp.ViewModels.AboutViewModel.mensaje"/>
+        </member>
+        <member name="F:AncestralApp.ViewModels.AboutViewModel.refrescarCommand">
+            <summary>The backing field for <see cref="P:AncestralApp.ViewModels.AboutViewModel.RefrescarCommand"/>.</summary>
+        </member>
+        <member name="P:AncestralApp.ViewModels.AboutViewModel.RefrescarCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IRelayCommand"/> instance wrapping <see cref="M:AncestralApp.ViewModels.AboutViewModel.Refrescar"/>.</summary>
+        </member>
+        <member name="T:AncestralApp.ViewModels.ClienteDetailViewModel">
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+        </member>
+        <member name="P:AncestralApp.ViewModels.ClienteDetailViewModel.Model">
+            <inheritdoc cref="F:AncestralApp.ViewModels.ClienteDetailViewModel.model"/>
+        </member>
+        <member name="P:AncestralApp.ViewModels.ClienteDetailViewModel.IsNew">
+            <inheritdoc cref="F:AncestralApp.ViewModels.ClienteDetailViewModel.isNew"/>
+        </member>
+        <member name="P:AncestralApp.ViewModels.ClienteDetailViewModel.SelectedTipoPrecio">
+            <inheritdoc cref="F:AncestralApp.ViewModels.ClienteDetailViewModel.selectedTipoPrecio"/>
+        </member>
+        <member name="M:AncestralApp.ViewModels.ClienteDetailViewModel.OnSelectedTipoPrecioChanged(AncestralApp.Models.TipoPrecio)">
+            <summary>Executes the logic for when <see cref="P:AncestralApp.ViewModels.ClienteDetailViewModel.SelectedTipoPrecio"/> just changed.</summary>
+            <param name="value">The new property value that was set.</param>
+            <remarks>This method is invoked right after the value of <see cref="P:AncestralApp.ViewModels.ClienteDetailViewModel.SelectedTipoPrecio"/> is changed.</remarks>
+        </member>
+        <member name="F:AncestralApp.ViewModels.ClienteDetailViewModel.saveCommand">
+            <summary>The backing field for <see cref="P:AncestralApp.ViewModels.ClienteDetailViewModel.SaveCommand"/>.</summary>
+        </member>
+        <member name="P:AncestralApp.ViewModels.ClienteDetailViewModel.SaveCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:AncestralApp.ViewModels.ClienteDetailViewModel.SaveAsync"/>.</summary>
+        </member>
+        <member name="F:AncestralApp.ViewModels.ClienteDetailViewModel.cancelCommand">
+            <summary>The backing field for <see cref="P:AncestralApp.ViewModels.ClienteDetailViewModel.CancelCommand"/>.</summary>
+        </member>
+        <member name="P:AncestralApp.ViewModels.ClienteDetailViewModel.CancelCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:AncestralApp.ViewModels.ClienteDetailViewModel.CancelAsync"/>.</summary>
+        </member>
+        <member name="T:AncestralApp.ViewModels.ClientesViewModel">
+            <inheritdoc/>
+            <inheritdoc/>
+        </member>
+        <member name="P:AncestralApp.ViewModels.ClientesViewModel.IsBusy">
+            <inheritdoc cref="F:AncestralApp.ViewModels.ClientesViewModel.isBusy"/>
+        </member>
+        <member name="P:AncestralApp.ViewModels.ClientesViewModel.SearchText">
+            <inheritdoc cref="F:AncestralApp.ViewModels.ClientesViewModel.searchText"/>
+        </member>
+        <member name="P:AncestralApp.ViewModels.ClientesViewModel.FilterTipoCliente">
+            <inheritdoc cref="F:AncestralApp.ViewModels.ClientesViewModel.filterTipoCliente"/>
+        </member>
+        <member name="P:AncestralApp.ViewModels.ClientesViewModel.FilterTipoPrecioId">
+            <inheritdoc cref="F:AncestralApp.ViewModels.ClientesViewModel.filterTipoPrecioId"/>
+        </member>
+        <member name="P:AncestralApp.ViewModels.ClientesViewModel.FilterSoloSaldoPositivo">
+            <inheritdoc cref="F:AncestralApp.ViewModels.ClientesViewModel.filterSoloSaldoPositivo"/>
+        </member>
+        <member name="M:AncestralApp.ViewModels.ClientesViewModel.OnSearchTextChanged(System.String)">
+            <summary>Executes the logic for when <see cref="P:AncestralApp.ViewModels.ClientesViewModel.SearchText"/> just changed.</summary>
+            <param name="value">The new property value that was set.</param>
+            <remarks>This method is invoked right after the value of <see cref="P:AncestralApp.ViewModels.ClientesViewModel.SearchText"/> is changed.</remarks>
+        </member>
+        <member name="M:AncestralApp.ViewModels.ClientesViewModel.OnFilterTipoClienteChanged(System.String)">
+            <summary>Executes the logic for when <see cref="P:AncestralApp.ViewModels.ClientesViewModel.FilterTipoCliente"/> just changed.</summary>
+            <param name="value">The new property value that was set.</param>
+            <remarks>This method is invoked right after the value of <see cref="P:AncestralApp.ViewModels.ClientesViewModel.FilterTipoCliente"/> is changed.</remarks>
+        </member>
+        <member name="M:AncestralApp.ViewModels.ClientesViewModel.OnFilterTipoPrecioIdChanged(System.Nullable{System.Int16})">
+            <summary>Executes the logic for when <see cref="P:AncestralApp.ViewModels.ClientesViewModel.FilterTipoPrecioId"/> just changed.</summary>
+            <param name="value">The new property value that was set.</param>
+            <remarks>This method is invoked right after the value of <see cref="P:AncestralApp.ViewModels.ClientesViewModel.FilterTipoPrecioId"/> is changed.</remarks>
+        </member>
+        <member name="M:AncestralApp.ViewModels.ClientesViewModel.OnFilterSoloSaldoPositivoChanged(System.Boolean)">
+            <summary>Executes the logic for when <see cref="P:AncestralApp.ViewModels.ClientesViewModel.FilterSoloSaldoPositivo"/> just changed.</summary>
+            <param name="value">The new property value that was set.</param>
+            <remarks>This method is invoked right after the value of <see cref="P:AncestralApp.ViewModels.ClientesViewModel.FilterSoloSaldoPositivo"/> is changed.</remarks>
+        </member>
+        <member name="F:AncestralApp.ViewModels.ClientesViewModel.loadClientesCommand">
+            <summary>The backing field for <see cref="P:AncestralApp.ViewModels.ClientesViewModel.LoadClientesCommand"/>.</summary>
+        </member>
+        <member name="P:AncestralApp.ViewModels.ClientesViewModel.LoadClientesCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:AncestralApp.ViewModels.ClientesViewModel.LoadClientesAsync"/>.</summary>
+        </member>
+        <member name="T:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs">
+            <summary>
+            A helper type providing cached, reusable <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instances
+            for all properties generated with <see cref="T:CommunityToolkit.Mvvm.ComponentModel.ObservablePropertyAttribute"/>.
+            </summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.Mensaje">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "Mensaje" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.Model">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "Model" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.IsNew">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "IsNew" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.SelectedTipoPrecio">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "SelectedTipoPrecio" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.IsBusy">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "IsBusy" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.SearchText">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "SearchText" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.FilterTipoCliente">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "FilterTipoCliente" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.FilterTipoPrecioId">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "FilterTipoPrecioId" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.FilterSoloSaldoPositivo">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "FilterSoloSaldoPositivo" generated properties.</summary>
+        </member>
+        <member name="T:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs">
+            <summary>
+            A helper type providing cached, reusable <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instances
+            for all properties generated with <see cref="T:CommunityToolkit.Mvvm.ComponentModel.ObservablePropertyAttribute"/>.
+            </summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.Mensaje">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "Mensaje" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.Model">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "Model" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.IsNew">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "IsNew" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.SelectedTipoPrecio">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "SelectedTipoPrecio" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.IsBusy">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "IsBusy" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.SearchText">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "SearchText" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.FilterTipoCliente">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "FilterTipoCliente" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.FilterTipoPrecioId">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "FilterTipoPrecioId" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.FilterSoloSaldoPositivo">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "FilterSoloSaldoPositivo" generated properties.</summary>
+        </member>
+    </members>
+</doc>

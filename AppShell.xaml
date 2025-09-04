@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="AncestralApp.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:AncestralApp"
+    xmlns:views="clr-namespace:AncestralApp.Views"
+    Shell.FlyoutBehavior="Flyout"
+    Title="AncestralApp">
+
+    <!-- INICIO (Home) – queda como la primera sección y será la página por defecto -->
+    <FlyoutItem Title="Inicio" Route="home">
+        <ShellContent
+            Title="Home"
+            ContentTemplate="{DataTemplate local:MainPage}"
+            Route="MainPage" />
+    </FlyoutItem>
+
+    <!-- Registrar Pedido -->
+    <FlyoutItem Title="Registrar Pedido" Route="registrar-pedido">
+        <ShellContent 
+            ContentTemplate="{DataTemplate views:RegistrarPedidoPage}" />
+    </FlyoutItem>
+
+    <!-- Pedidos -->
+    <FlyoutItem Title="Pedidos" Route="pedidos">
+        <ShellContent 
+            ContentTemplate="{DataTemplate views:PedidosPage}" />
+    </FlyoutItem>
+
+    <!-- Productos -->
+    <FlyoutItem Title="Productos" Route="productos">
+        <ShellContent 
+            ContentTemplate="{DataTemplate views:ProductosPage}" />
+    </FlyoutItem>
+
+    <!-- Catálogo (Precios) -->
+    <FlyoutItem Title="Catálogo (Precios)" Route="catalogo">
+        <ShellContent 
+            ContentTemplate="{DataTemplate views:CatalogoPage}" />
+    </FlyoutItem>
+
+    <!-- Equipos -->
+    <FlyoutItem Title="Equipos" Route="equipos">
+        <ShellContent 
+            ContentTemplate="{DataTemplate views:EquiposPage}" />
+    </FlyoutItem>
+
+    <!-- Inventario -->
+    <FlyoutItem Title="Inventario" Route="inventario">
+        <ShellContent 
+            ContentTemplate="{DataTemplate views:InventarioPage}" />
+    </FlyoutItem>
+
+    <!-- Clientes -->
+    <FlyoutItem Title="Clientes" Route="clientes">
+        <ShellContent 
+            Title="Clientes"
+            Route="clientes"
+            ContentTemplate="{DataTemplate views:ClientesPage}" />
+    </FlyoutItem>
+
+    <!-- Transacciones (Pagos) -->
+    <FlyoutItem Title="Transacciones (Pagos)" Route="transacciones">
+        <ShellContent 
+            ContentTemplate="{DataTemplate views:TransaccionesPage}" />
+    </FlyoutItem>
+
+    <!-- Reportes -->
+    <FlyoutItem Title="Reportes" Route="reportes">
+        <ShellContent 
+            ContentTemplate="{DataTemplate views:ReportesPage}" />
+    </FlyoutItem>
+
+    <!-- Usuarios -->
+    <FlyoutItem Title="Usuarios" Route="usuarios">
+        <ShellContent 
+            ContentTemplate="{DataTemplate views:UsuariosPage}" />
+    </FlyoutItem>
+
+    <!-- Configuración -->
+    <FlyoutItem Title="Configuración" Route="configuracion">
+        <ShellContent 
+            ContentTemplate="{DataTemplate views:ConfiguracionPage}" />
+    </FlyoutItem>
+
+    <!-- Acerca de -->
+    <FlyoutItem Title="Acerca de" Route="acerca">
+        <ShellContent 
+            Title="Acerca de" 
+            Route="about" 
+            ContentTemplate="{DataTemplate views:AboutPage}" />
+    </FlyoutItem>
+
+</Shell>
+
+
+    
+

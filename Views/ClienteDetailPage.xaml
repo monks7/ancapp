@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:conv="clr-namespace:AncestralApp.Converters"
+             xmlns:ctrls="clr-namespace:AncestralApp.Controls"
+             x:Class="AncestralApp.Views.ClienteDetailPage"
+             Title="Datos del Cliente">
+
+    <ContentPage.Resources>
+        <conv:InverseBoolConverter x:Key="InvBool" />
+    </ContentPage.Resources>
+    
+    <ContentPage.ToolbarItems>
+        <ToolbarItem Text="Guardar" Order="Primary" Priority="0"
+                 Command="{Binding SaveAsyncCommand}" />
+        <ToolbarItem Text="Cancelar" Order="Secondary" Priority="1"
+                 Command="{Binding CancelAsyncCommand}" />
+    </ContentPage.ToolbarItems>
+
+    <ScrollView>
+        <VerticalStackLayout Padding="16" Spacing="14">
+
+            <!-- Nombre -->
+            <Label Text="Nombre *" />
+            <Entry Text="{Binding Model.NombreCliente}" />
+
+            <!-- Tipo cliente -->
+            <Label Text="Tipo de cliente" />
+            <Picker ItemsSource="{Binding TiposCliente}"
+              SelectedItem="{Binding Model.TipoCliente, Mode=TwoWay}" />
+
+            <!-- Responsable -->
+            <Label Text="Responsable" />
+            <Entry Text="{Binding Model.Responsable}" />
+
+            <!-- Aniversario: null permitido -->
+            <Label Text="Aniversario (opcional)" />
+            <ctrls:NullableDatePicker NullableDate="{Binding Model.Aniversario}" />
+
+            <!-- Tipo de precio -->
+            <Label Text="Tipo de precio" />
+            <Picker ItemsSource="{Binding TiposPrecio}"
+              ItemDisplayBinding="{Binding Nombre}"
+              SelectedItem="{Binding SelectedTipoPrecio, Mode=TwoWay}" />
+
+            <!-- BLOQUE SOLO EN EDICIÓN (ocultar cuando IsNew=true) -->
+            <VerticalStackLayout IsVisible="{Binding IsNew, Converter={StaticResource InvBool}}" Spacing="10">
+
+                <Label Text="Barriles" />
+                <Entry Keyboard="Numeric" Text="{Binding Model.BarrilCliente}" />
+
+                <Label Text="CO2" />
+                <Entry Keyboard="Numeric" Text="{Binding Model.Co2Cliente}" />
+
+                <Label Text="Saldo Bs." />
+                <Entry Keyboard="Numeric" Text="{Binding Model.SaldoCliente}" />
+            </VerticalStackLayout>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
